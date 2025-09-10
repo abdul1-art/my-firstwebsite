@@ -1,0 +1,76 @@
+body {
+    background-image: url(uccing.jpg); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+*{
+   margin: 0%;
+   padding: 0%;
+   box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 800px;
+    background-color: aqua;
+    padding: 3px;
+    margin: 0 auto;
+}
+
+header{
+     padding: 5px;
+
+}
+
+main{
+    padding: 15px;
+}
+
+header h1 {
+    margin-bottom: 11px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+li a {
+    text-decoration: none;
+    color: black;
+    font-weight: lighter;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+li a :hover {
+    color: aqua;
+    text-decoration: none;
+    font-weight: lighter;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5px;
+}
+
+.gambar {
+   width: 100%;
+   height: 300px;
+    background-image: url(fuji.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+footer{
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+    
